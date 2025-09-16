@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le-Catering</title>
+    <link rel="stylesheet" href="./cateringxx3.css">
+
+     <script>
+  const hamburger = document.querySelector(".hamburger");
+  const navLinks = document.querySelector(".nav-links");
+
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+</script>
+
+</head>
+
+<body>
+    <header id="header">
+        <nav class="c1">
+           <a href="#header"> <button class="c01" id="button1">Gourmet au Catering</button></a>
+            <div class="c03">
+               <a href="#About"> <button class="c01 c02" id="button2" >About</button></a>
+                <a href="#Menu"><button class="c01 c02" id="button3">Menu</button></a>
+                <a href="#Contact"><button class="c01 c02" id="button4">Contact</button></a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="main">
+
+            <div class="divid1"><img src="./image/hamburger.jpg" alt="Le-Catering" id="divid1">
+                <div id="divid2"><h4>Le-Catering</h4></div>
+            </div>
+            
+        </section>
+        <br><br>
+        <section id="About">
+            <div id="s2div1">
+                <img src="./image/tablesetting2.jpg" alt="image 1" id="img1">
+            </div>
+            <div id="s2div2">
+                <h1 class="h1">About Catering</h1><br><br>
+                <h3 class="h1">Tradition since 1889</h3>
+                <p class="p22">The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                    magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+                    ea commodo consequat. Duis aute iruredolor in reprehenderit in voluptate velit esse cillum dolore eu
+                    fugiat nulla pariatur.We only use <span>seasonal</span> ingredients</p>
+                <p class="p11 p22">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit
+                    anim id est
+                    laborum consectetur adipiscing elit, sed do eiusmod temporincididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                    commodo consequat.</p>
+            </div>
+
+        </section>
+        <hr class="klas">
+        <section id="Menu">
+            <div id="s3div1">
+                <h1 style="text-align: center;">our Menu</h1><br>
+                <h4>Bread Basket</h4><br>
+                <p class="p11">Assortment of fresh baked fruit breads and muffins 5.50</p><br><br>
+                <h4>Honey Almond Granola with Fruits</h4><br>
+                <p class="p11">Natural cereal of honey toasted oats, raisins, almonds and dates 7.00</p><br><br>
+                <h4>Belgian Waffle</h4><br>
+                <p class="p11">Vanilla flavored batter with malted flour 7.50</p><br><br>
+                <h4>Scrambled eggs</h4><br>
+                <p class="p11">Scrambled eggs, roasted red pepper and garlic, with green onions 7.50</p><br><br>
+                <h4>Blueberry Pancakes</h4><br>
+                <p class="p11">With syrup, butter and lots of berries 8.50</p>
+            </div>
+            <div id="s3div2">
+                <img src="./image/tablesetting.jpg" alt="image 2" id="img2">
+            </div>
+            </div>
+        </section>
+        <hr class="klas">
+
+        <section id="Contact">
+            <div class="formdiv1">
+                <h1 id="h1contact">Contact</h1>
+                <p class="p00" id="p0">We offer full-service catering for any event, large or small. We understand your needs and we will
+                    cater
+                    the food to satisfy the biggerst criteria of them all, both look and taste. Do not hesitate to
+                    contact
+                    us.</p>
+                <p class="p00" id="p1" style="font-size: 42; color: #607d8b;">Catering Service, 42nd Living St, 43043 New York, NY</p>
+                <p class="p00" id="p2">You can also contact us by phone 00553123-2323 or email catering@catering.com, or you can send us a
+                    message here:</p>
+
+                <form action="#" method="post">
+                    <p>
+                        <label for="name"></label>
+                        <input type="text" id="name" name="name" placeholder="Name" required ;>
+                        <!-- <hr class="ak47"> -->
+                    </p>
+
+                    <p>
+                        <label for="count"></label>
+                        <input type="number" id="count"  name="count" required placeholder="How Many People">
+                        <!-- <hr class="ak47"> -->
+                    </p>
+
+                   <p>
+                        <label for="datetime"></label>
+                        <input type="datetime-local" id="datetime"  value="2020-11-16T20:00" required>
+                        <!-- <hr class="ak47"> -->
+                   </p>
+
+                    <p>
+                        <label for="message"></label>
+                        <input type="text" id="message" rows="3" placeholder="Message/Special requirements"></input><br>
+                        <!-- <hr class="ak47"> -->
+                    </p>
+                   <p id="submit"> <button type="submit" id="b1">SEND MESSAGE</button></p>
+                </form>
+            </div>     
+        </section>
+    </main>
+    <footer>
+        <p>Powered by <a href="#">w3css</a></p>
+    </footer>
+
+</body>
+</html>
